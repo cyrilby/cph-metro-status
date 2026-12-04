@@ -57,7 +57,7 @@ unmapped_entries = [
 ]
 n_unmapped = len(unmapped_entries)
 
-mapping_file = "data/unmapped_entries.xlsx"
+mapping_file = "unmapped_entries.xlsx"
 
 if n_unmapped >= 1:
     print(f"Note: There are a total of {n_unmapped} unmapped status messages:\n")
