@@ -7,5 +7,4 @@ credentials/azure_conn.txt
 /.venv
 /.vscode
 unmapped_entries.xlsx
-data/unmapped_status_messages.xlsx
 database.duckdb
